@@ -1,4 +1,5 @@
 # CoreStack Engineering Monorepo & Development Archive (2024–2026)
+This project is open-source and free to use under the MIT License.
 
 **Principal Architect:** Early Pajo ([@EARL146](https://github.com/EARL146))  
 **Official Monorepo Repository:** Production Source Code Archive
